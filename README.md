@@ -1,4 +1,4 @@
-<p align="center"><a href="https://prestiatrade.com/"><picture><source media="(max-width: 700px)" srcset="assets/atlas-mobile.svg" /><img src="assets/atlas.svg" alt="Prestia Trade LLC | Industrial sourcing and global trade | Sacramento, California" width="100%" /></picture></a></p>
+<p align="center"><a href="https://prestiatrade.com/"><picture><source media="(max-width: 700px)" srcset="assets/trade-routes-mobile.svg" /><img src="assets/trade-routes.svg" alt="Prestia Trade LLC | Industrial sourcing and global trade | Sacramento, California" width="100%" /></picture></a></p>
 
 <p align="center"><a href="https://prestiatrade.com/">Website</a> &nbsp;·&nbsp; <a href="https://prestiatrade.com/industrial-materials-sourcing/">Materials</a> &nbsp;·&nbsp; <a href="https://prestiatrade.com/healthcare-medtech-partnerships/">MedTech</a> &nbsp;·&nbsp; <a href="https://prestiatrade.com/get-a-quote/"><strong>Get a quote</strong></a></p>
 
