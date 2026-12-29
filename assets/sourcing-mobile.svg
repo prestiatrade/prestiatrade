@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="700" height="640" viewBox="0 0 700 640" role="img" aria-label="Define the material, compare offers and plan delivery">
+<title>Define the material, compare offers and plan delivery</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}.display{font-family:Georgia,"Times New Roman",serif}.cap{font-weight:600;letter-spacing:4px}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y2=".55"><stop stop-color="#153d31"/><stop offset=".6" stop-color="#0f2a1d"/><stop offset="1" stop-color="#041f1b"/></linearGradient>
+<linearGradient id="brass" x1="0" y1=".2" x2="1" y2=".7"><stop stop-color="#fde6a5"/><stop offset=".6" stop-color="#e8c17b"/><stop offset="1" stop-color="#d2a85f"/></linearGradient>
+<clipPath id="edge"><rect width="700" height="640" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="700" height="640" fill="url(#bg)"/>
+<rect width="700" height="640" fill="#f8f5ea"/><path d="M93 171v86" stroke="#ab8e52" stroke-dasharray="6 7" stroke-width="2" opacity=".6"/><circle class="motion" r="4.6" fill="#9c7328"><animateMotion begin="-4s" dur="8s" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="linear" path="M93 171v86" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.42;.5;1" begin="-4s" dur="8s" repeatCount="indefinite"/></circle><path d="M93 373v86" stroke="#ab8e52" stroke-dasharray="6 7" stroke-width="2" opacity=".6"/><circle class="motion" r="4.6" fill="#9c7328"><animateMotion begin="0s" dur="8s" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="linear" path="M93 373v86" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.42;.5;1" begin="0s" dur="8s" repeatCount="indefinite"/></circle><g transform="translate(93 113)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" stroke="#154936"><circle r="57" fill="#fffdf7" stroke="#ccb37d" stroke-width="1.8"/><path d="M-20 -33H9L23 -19V8M9 -33V-19H23M-20 -33V29H-7M-10 -10H10M-10 -1H1"/><path d="M-1 29L2 18L23 -3Q26 -6 29 -3L32 0Q35 3 32 6L11 27Z M19 1L28 10" stroke="#8e681f"/></g>
+<text x="186" y="67" font-size="44" fill="#113927" class="display" letter-spacing="-1" >Define the material</text>
+<text x="186" y="117" font-size="32" fill="#384f44" >Share the quantity and a</text>
+<text x="186" y="159" font-size="32" fill="#384f44" >grade, drawing or sample.</text>
+<g transform="translate(93 315)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" stroke="#154936"><circle r="57" fill="#fffdf7" stroke="#ccb37d" stroke-width="1.8"/><rect x="-32" y="-26" width="43" height="52" rx="5"/><path d="M-21 -12H0M-21 0H-5M-21 12H-8M-6 -26V-31H27Q32 -31 32 -26V-3"/><circle cx="16" cy="14" r="18" stroke="#8e681f"/><path d="M8 14L14 20L24 8" stroke="#8e681f"/></g>
+<text x="186" y="269" font-size="44" fill="#113927" class="display" letter-spacing="-1" >Compare offers</text>
+<text x="186" y="319" font-size="32" fill="#384f44" >Match the finish, packaging</text>
+<text x="186" y="361" font-size="32" fill="#384f44" >and lead time across quotes.</text>
+<g transform="translate(93 517)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" stroke="#154936"><circle r="57" fill="#fffdf7" stroke="#ccb37d" stroke-width="1.8"/><path d="M-30 -15L0 -31L30 -15V17L0 33L-30 17Z M-30 -15L0 1L30 -15 M0 1V33"/><path d="M-15 -23L15 -7V9L22 5V-11L-8 -27 M-22 9L-12 14" stroke="#8e681f"/></g>
+<text x="186" y="471" font-size="44" fill="#113927" class="display" letter-spacing="-1" >Plan delivery</text>
+<text x="186" y="521" font-size="32" fill="#384f44" >Agree on the handoff point,</text>
+<text x="186" y="563" font-size="32" fill="#384f44" >date and required documents.</text><rect x="1" y="1" width="698" height="638" rx="31" fill="none" stroke="#d1c39e" stroke-width="2"/>
+</g>
+</svg>
